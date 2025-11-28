@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        header{
+            background-color: white;
+            padding-top: 20px;
+        }
+
+        
+
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            box-shadow: 0 5px 5px lightgrey;
+        }
+
+        
+
+        .nav-links a{
+            color: black;
+            text-decoration: none;
+       }
+
+        .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+ 
+       a{
+        color: black;
+        text-decoration: none;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       }
+
+      
+      .btn{
+        background-color: blue;
+        padding: 10px;
+        border-radius: 5px;
+        color: white;
+      }
+
+      
+
+       .super{
+        width:80px;
+        padding-bottom: 10px;
+       }
+
+       .head{
+        position: absolute;
+        padding-left: 250px;
+        padding-top: 10px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: larger;
+       }
+
+       .smart{
+        position: relative;
+        padding-right:800px;
+        line-height: 50px;
+       }
+
+       .selected{
+        padding-top: 150px;
+        padding-left: 150px;
+        padding-right: 170px;
+       }
+
+       .choose{
+        position: relative;
+        padding-right: 600px;
+        padding-left: 100px;
+        bottom: 20px;
+        font-size: large;
+        word-spacing: 2px;
+        line-height: 30px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: grey;
+        
+       }
+
+       .child{
+        position: relative;
+       padding-left: 670px;
+       bottom: 390px;
+       width:400px;
+       }
+
+       .stats {
+       display: flex;
+       align-items: flex-start;
+       gap: 40px;
+       margin-left: 100px;
+       font-family:Verdana, Geneva, Tahoma, sans-serif;
+       color: gray;
+       
+       }
+
+       .stat {
+        text-align: start;
+        margin-top: 25px;
+        margin-bottom: 250px;
+
+        }
+
+       .stat h2 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #0b0b0b;
+        margin-bottom: 5px;
+       }
+
+       .stat p {
+        font-size: 14px;
+        color: #555;
+        margin: 0;
+       }
+
+       .divider {
+        width: 1px;
+        height: 40px;
+        background-color: #d1d1d1;
+       }
+
+       .button {
+        background-color: #1e05fa;
+        color: white;
+        border: none;
+        padding: 15px 32px;
+        text-align: end;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 20px;
+        margin: 40px 90px;
+        border-radius: 5px;
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: bold;
+       }
+
+       .img{
+        position: relative;
+        bottom: 250px;
+        margin-left: 250px;
+       }
+
+       .reading{
+        position:absolute;
+        padding-right: 350px;
+        padding-left: 550px;
+        top:35px;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+       }
+
+       .system{
+        display: grid;
+        font-size:larger;
+        text-align: justify;
+        line-height: 50px;
+        padding-left: 50px;
+      }
+
+      .second{
+        display: grid;
+        row-gap: 23px;
+        padding-left: 550px;
+        position: relative;
+        bottom: 355px;
+     }
+
+     .hero{
+        position: relative;
+        text-align: center;
+        bottom:550px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: small;
+     }
+
+     .model{
+        font-size: 20px;
+        text-align: center;
+        padding-left: 370px;
+        padding-right: 370px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: #555;
+        line-height: 30px;
+        margin-top: 25px;
+     }
+
+     .grid{
+        display: grid;
+        grid-template-columns:repeat(4,2fr);
+        position: relative;
+        bottom: 500px;
+        margin-left: 150px;
+        margin-right: 10px;
+        gap: 20px;
+        box-sizing: border-box;
+     }
+
+     .items{
+        background-color: rgb(239, 248, 251);
+        border: none;
+        font-size: 20px;
+        border-right: 5px solid blue;
+        border-radius: 20px;
+        padding-bottom: 250px;
+        padding-right: 250px;
+        width:150px;
+        height: 10px;
+     }
+
+    
+        
+     .items{
+        grid-template-columns: repeat(4,1fr);
+     }
+
+     .card{
+        position: absolute;
+        bottom: 25px;
+        padding-left: 100px;
+        padding-right: 970px;
+        line-height: 35px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: rgb(83, 81, 81);
+        font-size: 90%;
+        justify-content: space-evenly;
+     }
+
+     .line1{
+        position: absolute;
+        bottom: 25px;
+        padding-left: 100px;
+        padding-right: 550px;
+        line-height: 35px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: rgb(83, 81, 81);
+        font-size: 90%;
+        justify-content: space-evenly;
+     }
+
+     .line2{
+         position: absolute;
+        bottom: 25px;
+        padding-left: 100px;
+        padding-right: 95px;
+        line-height: 35px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: rgb(83, 81, 81);
+        font-size: 90%;
+     }
+
+     .line3{
+        position: absolute;
+        bottom: 20px;
+        padding-left: 100px;
+        padding-right: 970px;
+        line-height: 35px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: rgb(83, 81, 81);
+        font-size: 90%;
+        justify-content: space-evenly;
+     }
+     
+        
+
+     .profile{
+        position: absolute;
+        top: 25px;
+        padding-left: 20px;
+     }
+
+
+     .flex{
+        background-color: rgb(239, 248, 251);
+        border: none;
+        font-size: 20px;
+        border-right: 5px solid blue;
+        border-radius: 20px;
+        padding-bottom: 250px;
+        padding-right: 250px;
+        width:150px;
+     }
+
+
+     .name{
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        position: relative;
+        margin-top: 30px;
+        bottom: 500px;
+        margin-left: 150px;
+        margin-right: 10px;
+        box-sizing: border-box;
+     }
+
+        
+     
+
+    .collage{
+        position: relative;
+        bottom: 450px;
+        text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     }
+    
+     .submit{
+        display: flex;
+        width: 300px;
+        height: 300px;
+        padding-left: 135px;
+        gap: 40px;
+        position: relative;
+        bottom: 400px;
+
+
+     }
+
+     .digital{
+        display: flex;
+        width: 300px;
+        height: 300px;
+        padding-left: 135px;
+        gap: 30px;
+        margin-top: 30px;
+        position: relative;
+        bottom: 400px;
+     }
+
+     .body{
+        position: relative;
+        bottom: 350px;
+        text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     }
+
+     .strong{
+        position: relative;
+        bottom: 330px;
+        text-align: center;
+        padding-left: 430px;
+        padding-right: 430px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: 18px;
+        color: #555;
+     }
+
+     .last{
+        display: grid;
+        grid-template-rows: repeat(4,1fr);
+        margin-left: 150px;
+        margin-right: 10px;
+        box-sizing: border-box;
+        position: relative;
+        bottom: 300px;
+        background-color: #e3f1f3;
+        width: 1200px;
+        height: 60px;
+        border-radius: 10px;
+        margin-top: 20px;
+     }
+
+     .point{
+        margin-top: 20px;
+        margin-left: 20px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: #353535;
+     }
+
+     .plus{
+        text-align: center;
+        background-color: #1e05fa;
+        color: white;
+        border-radius: 50%;
+        width: 35px;
+        height: 35px;
+        margin-left: 1120px;
+        position: relative;
+        bottom: 27px;
+        font-size: 20px;
+        }
+
+     .long{
+        background-color: #1e05fa;
+        height: 270px;
+        width: 1650px;
+        position: relative;
+        bottom: 220px;
+        margin-bottom: 50px;
+        }
+
+     .product{
+            position: relative;
+            top: 50px;
+            margin-left: 100px;
+     }
+
+     .source{
+        position: relative;
+        top: 60px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: white;
+        margin-left: 100px;
+        margin-right: 1350px;
+        font-size: 18px;
+     }
+
+     .again{
+        position: relative;
+        top: 60px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: white;
+        font-weight: bold;
+        font-size: 27px;
+        margin-left: 100px;
+        
+     }
+
+     .resource{
+        color: white;
+     }
+     
+
+     .h4{
+        position: relative;
+        margin-left: 450px;
+        bottom: 120px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: large;
+     }
+
+     .paragraph{
+        position: relative;
+        margin-left: 450px;
+        bottom: 100px;
+        line-height: 35px;
+        font-size: 17px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     }
+
+     .brave{
+        display: grid;
+        margin-left: 850px;
+        margin-bottom: 850px;
+     }
+
+     .plug{
+      position: relative;
+      margin-left: 250px;
+      bottom: 160px;
+     }
+
+     .light {
+      position: relative;
+      margin-left: 250px;
+      bottom: 170px;
+      line-height: 43px;
+      margin-right: 500px;
+      color: white;
+     }
+
+     .adding {
+      position: relative;
+      margin-left: 650px;
+      bottom: 330px;
+     }
+
+
+
+     
+
+        
+            
+            
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="content">
+
+            <img src="image/vts img1.webp" class="super">
+            <ul class="nav-links">
+           <li><a href="#">About Us</a></li>
+           <li><a href="#">Web Development</a></li>
+           <li><a href="#">Software Development</a></li>
+           <li><a href="#">Digital Marketing</a></li>
+           <li><a href="#"class="btn"><sapn style="color:white">Enquiry</sapn></a></li>
+           </ul>
+        </nav>
+    </header>
+
+    <section class="head">
+        <div class="smart">
+            <h1><span style="color: blue;">Technology</span>  is best when it brings people together.</h1>
+        </div>
+    </section>
+
+    <section class="selected">
+        <div class="choose">
+            <p>At <sapn style="color:blue">Vetri IT Systems,</sapn> we specialize in providing advanced technology solutions tailored to meet the unique needs of every business.</p>
+            </div>
+            <section class="stats">
+    <div class="stat-item">
+      <h2><span style="color:black">20+</span></h2>
+      <p>Projects</p>
+    </div>
+    <div class="divider"></div>
+    <div class="stat-item">
+      <h2><span style="color:black">20+</span></h2>
+      <p>Clients</p>
+    </div>
+    <div class="divider"></div>
+    <div class="stat-item">
+      <h2><spam style="color:black">30+</spam></h2>
+      <p>Technologies</p>
+    </div>
+  </section>
+  <a href="#"class="button">Get Started</a>
+  
+            <img src="image/vts img2.webp" class="child">
+        </div>
+    </section>
+
+    <section class="img">
+        <div class="play">
+            <img src="image/vts img3.webp" width="450px">
+        </div>
+
+        <div class="reading">
+            <h1>Why We Are The <span style="color:#1e05fa">Best</span> From Others?</h1>
+            <p class="system"> On Time Delivery</p>
+            <p class="system">  Quality Services</p>
+            <p class="system"> Expertise that Leads</p>
+            <p class="system">  Affordable Price</p>
+            <p class="system">  Best Customer Support</p>
+            <p class="system">  Proven Results and happy clients</p>
+            </div>
+
+
+            <div class="second">
+            <img src="image/grid1.webp" width="25px" style="background-color: lightblue; border-radius: 50%;">
+            <img src="image/grid2.png" width="25px" style="background-color: lightblue; border-radius: 50%;">
+            <img src="image/grid3.png" width="25px" style="background-color: lightblue; border-radius: 50%;">
+            <img src="image/grid4.png" width="25px" style="background-color: lightblue; border-radius: 50%;">
+            <img src="image/grid5.png" width="25px" style="background-color: lightblue; border-radius: 50%;">
+            <img src="image/grid6.png" width="25px" style="background-color: lightblue; border-radius: 50%;">
+        </div>
+
+       
+    </section>
+
+    <section class="hero">
+        <div class="royal">
+            <h1>Our <span style="color:#1e05fa">Work Process</span></h1>
+            <p class="model">Our innovative process combines cutting-edge technology with creative problem-solving, ensuring tailored solutions that drive efficiency and growth for our clients.</p>
+            <img src="image/grid7.webp">
+            <h1>Our <span style="color: #1e05fa;">Client Testimonial</span></h1>
+            <p class="model">What Our Customers Are Saying. Hear from the people who trust us to deliver excellence every time.</p>
+        </div>
+    </section>
+
+    <section class="grid">
+        <div class="items">
+            <div class="profile">
+            <img src="image/profile1.webp" width="70px" height="70px" style="border-radius: 50%;">
+            </div>
+            <div class="card">
+            <h3><sapn style="color: black;">Riya</sapn></h3>
+            <p>"Vetri IT Systems built a custom CRM for us that improved our team collaboration and tracking. The results were instant!"</p>
+            <p><span style="color:rgb(245, 185, 5)">★★★★★</span></p>
+            </div>
+            </div>
+
+            <div class="items">
+            <div class="profile">
+            <img src="image/profile2.webp" width="70px" height="70px" style="border-radius: 50%;">
+            </div>
+            <div class="line1">
+            <h3><sapn style="color: black;">Johan</sapn></h3>
+            <p>"The cloud migration handled by Vetri IT was smooth and stress-free. Our operations are now faster and more secure."</p>
+            <p><span style="color:rgb(245, 185, 5)">★★★★★</span></p>
+            </div>
+            </div>
+
+            <div class="items">
+            <div class="profile">
+            <img src="image/profile3.webp" width="70px" height="70px" style="border-radius: 50%;">
+            </div>
+            <div class="line2">
+            <h3><sapn style="color: black;">Danish</sapn></h3>
+            <p>"Their support team is extremely responsive. Whenever we needed help, they were just a call away. Amazing service!"</p>
+            <p><span style="color:rgb(245, 185, 5)">★★★★★</span></p>
+            </div>
+            </div>
+            </section>
+
+
+            <section class="name">
+            <div class="flex">
+            <div class="profile">
+            <img src="image/profile4.webp" width="70px" height="70px" style="border-radius: 50%;">
+            </div>
+            <div class="line3">
+            <h3><sapn style="color: black;">Ritika</sapn></h3>
+            <p>"We approached Vetri IT for a mobile app solution, and they delivered a sleek, user-friendly app right on schedule!"</p>
+            <p><span style="color:rgb(245, 185, 5)">★★★★★</span></p>
+            </div>
+            </div>
+            </section>
+
+            <section class="project">
+               <div class="collage">
+                <h1>Our <span style="color: #1e05fa;">Projects</span></h1>
+               </div>
+
+               <div class="submit">
+                <img src="image/our1.webp">
+                <img src="image/our2.webp">
+                <img src="image/our3.webp">
+               </div>
+
+               <div class="digital">
+                <img src="image/our4.webp">
+               </div>
+
+               <div class="body">
+                <h1>Frequently <span style="color: #1e05fa;">Asked Questions</span></h1>
+               </div>
+               <div class="strong">
+                <p>We aim to provide clarity and transparency, ensuring you feel confident at every stage of your journey. If you have further questions, don’t hesitate to contact us directly!</p>
+               </div>
+            </section>
+
+            <section class="last">
+                <div class="point">
+                    <p>What services does Vetri IT Systems offer?</p>
+                    <h4 class="plus">+</h4>
+                    </div>
+                    
+               </section>
+
+                <section class="last">
+                <div class="point">
+                    <p>How does Vetri IT ensure data security?</p>
+                    <h4 class="plus">+</h4>
+                </div>
+                </section>
+
+                <section class="last">        
+                <div class="point">
+                    <p>What industries does Vetri IT support?</p>
+                    <h4 class="plus">+</h4>
+                </div>
+                </section>
+ 
+                <section class="last">
+                <div class="point">
+                    <p>How can I contact Vetri IT for support?</p>
+                    <h4 class="plus">+</h4>
+                </div>
+                </section>
+
+                <section class="long">
+                        <div class="product">
+                            <img src="image/vetri.webp" width="95px" style="background-color: #1e05fa; border-radius: 50%;">
+                            </div>
+
+                            <div class="source">
+                        <h2>Vetri</h2>
+                        </div>
+                        <div class="again">
+                        <p>IT System</p> 
+                        </div> 
+
+                        <div class="resource">
+                            <div class="h4">
+                            <h4>Quick Links</h4>
+                            </div>
+                            <div class="paragraph">
+                            <p>About Us</p>
+                            <p>Web Development</p>
+                            <p>Software Development</p>
+                            <p>Digital Marketing</p>
+                            </div>
+                        </div>
+
+                        <div class="h4">
+                            <h4 class="plug">Contact Details</h4>
+                        </div>
+
+                        <div class="paragraph">
+                            <p class="light">8438558627, 8438558527</p>
+                            <p class="light">business@vetriit.com</p>
+                            <p class="light">VTS & VIS, April’s Complex,</p>
+                            <P class="light" style="line-height: 10px;">Shanthi Complex, Surandai.</p>
+                        </div>
+
+                        <div class="h4">
+                           <h4 class="adding">Follow Us<h4>
+                           </div>
+                           </section>
+</body>
+</html>
